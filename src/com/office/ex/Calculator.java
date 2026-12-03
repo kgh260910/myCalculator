@@ -7,8 +7,10 @@ public class Calculator {
 		//int result = n1 + n2;
 		//System.out.println("result: " + result);
 		
-		AddCal addCal = new AddCal();
-		addCal.addCal(n1, n2);
+		//AddCal addCal = new AddCal();
+		//addCal.addCal(n1, n2);
+		IOperator operator = new AddCal();
+		operator.operate(n1, n2);
 		
 	}
 	
@@ -17,8 +19,10 @@ public class Calculator {
 		//int result = n1 - n2;
 		//System.out.println("result: " + result);
 	
-		SubCal subCal = new SubCal();
-		subCal.subCal(n1, n2);
+		//SubCal subCal = new SubCal();
+		//subCal.subCal(n1, n2);
+		IOperator operator = new SubCal();
+		operator.operate(n1, n2);
 		
 	}
 		
@@ -27,8 +31,10 @@ public class Calculator {
 		//int result = n1 * n2;
 		//System.out.println("result: " + result);
 	
-		MulCal mulCal = new MulCal();
-		mulCal.mulCal(n1, n2);
+		//MulCal mulCal = new MulCal();
+		//mulCal.mulCal(n1, n2);
+		IOperator operator = new MulCal();
+		operator.operate(n1, n2);
 		
 	}
 	
@@ -37,9 +43,11 @@ public class Calculator {
 		//int result = n1 / n2;
 		//System.out.println("result: " + result);
 	
-		DivCal divCal = new DivCal();
-		divCal.divCal(n1, n2);
-
+		//DivCal divCal = new DivCal();
+		//divCal.divCal(n1, n2);
+		IOperator operator = new DivCal();
+		operator.operate(n1, n2);
+		
 	}
 
 }
