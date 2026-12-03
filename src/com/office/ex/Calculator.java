@@ -2,6 +2,11 @@ package com.office.ex;
 
 public class Calculator {
 	
+	public void doOperate(int n1, int n2, IOperator iOperator) {
+		iOperator.operate(n1, n2);
+	}
+	
+	/*
 	// 덧셈
 	public void addCal(int n1, int n2) {
 		//int result = n1 + n2;
@@ -49,5 +54,5 @@ public class Calculator {
 		operator.operate(n1, n2);
 		
 	}
-
+	*/
 }
